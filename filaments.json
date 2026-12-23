@@ -1,0 +1,4939 @@
+{
+ "version": 1,
+ "sources": {
+  "bambu": "https://github.com/bambulab/BambuStudio/tree/master/resources/profiles/BBL/filament",
+  "spoolmandb": "https://github.com/Donkie/SpoolmanDB",
+  "bambu-filaments": "https://github.com/piitaya/bambu-filaments"
+ },
+ "types": {
+  "ABS": {
+   "calculatorType": "ABS",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.04,
+   "nozzleTemp": 270,
+   "nozzleTempMin": 240,
+   "nozzleTempMax": 280,
+   "bedTemp": 90,
+   "guideCostPerKgUsd": 15.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "ABS-GF": {
+   "calculatorType": "ABS",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.08,
+   "nozzleTemp": 270,
+   "nozzleTempMin": 240,
+   "nozzleTempMax": 280,
+   "bedTemp": 90,
+   "guideCostPerKgUsd": 26.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "ASA": {
+   "calculatorType": "ASA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.05,
+   "nozzleTemp": 270,
+   "nozzleTempMin": 240,
+   "nozzleTempMax": 280,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 26.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "ASA Aero": {
+   "calculatorType": "ASA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 0.99,
+   "nozzleTemp": 270,
+   "nozzleTempMin": 240,
+   "nozzleTempMax": 280,
+   "bedTemp": 90,
+   "guideCostPerKgUsd": 46.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "ASA-CF": {
+   "calculatorType": "ASA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.02,
+   "nozzleTemp": 275,
+   "nozzleTempMin": 250,
+   "nozzleTempMax": 280,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 33.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PA6-CF": {
+   "calculatorType": "PA",
+   "spoolWeights": [
+    500,
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.1,
+   "nozzleTemp": 275,
+   "nozzleTempMin": 260,
+   "nozzleTempMax": 300,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 76.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PA6-GF": {
+   "calculatorType": "PA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.14,
+   "nozzleTemp": 290,
+   "nozzleTempMin": 260,
+   "nozzleTempMax": 300,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 56.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PAHT-CF": {
+   "calculatorType": "PA",
+   "spoolWeights": [
+    500,
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.06,
+   "nozzleTemp": 290,
+   "nozzleTempMin": 260,
+   "nozzleTempMax": 300,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 91.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PC": {
+   "calculatorType": "PC",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.185,
+   "nozzleTemp": 280,
+   "nozzleTempMin": 260,
+   "nozzleTempMax": 290,
+   "bedTemp": 110,
+   "guideCostPerKgUsd": 36.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PC FR": {
+   "calculatorType": "PC",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.19,
+   "nozzleTemp": 280,
+   "nozzleTempMin": 260,
+   "nozzleTempMax": 290,
+   "bedTemp": 110,
+   "guideCostPerKgUsd": 51.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PET-CF": {
+   "calculatorType": "Other",
+   "spoolWeights": [
+    500,
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.29,
+   "nozzleTemp": 270,
+   "nozzleTempMin": 260,
+   "nozzleTempMax": 290,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 81.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PETG Basic": {
+   "calculatorType": "PETG",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.25,
+   "nozzleTemp": 255,
+   "nozzleTempMin": 230,
+   "nozzleTempMax": 270,
+   "bedTemp": 70,
+   "guideCostPerKgUsd": 13.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PETG HF": {
+   "calculatorType": "PETG",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.28,
+   "nozzleTemp": 245,
+   "nozzleTempMin": 230,
+   "nozzleTempMax": 270,
+   "bedTemp": 70,
+   "guideCostPerKgUsd": 15.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PETG Matte": {
+   "calculatorType": "PETG",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.25,
+   "nozzleTemp": 255,
+   "nozzleTempMin": 230,
+   "nozzleTempMax": 270,
+   "bedTemp": 70,
+   "guideCostPerKgUsd": 13.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PETG Translucent": {
+   "calculatorType": "PETG",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.25,
+   "nozzleTemp": 245,
+   "nozzleTempMin": 230,
+   "nozzleTempMax": 270,
+   "bedTemp": 70,
+   "guideCostPerKgUsd": 15.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PETG-CF": {
+   "calculatorType": "PETG-CF",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.25,
+   "nozzleTemp": 255,
+   "nozzleTempMin": 240,
+   "nozzleTempMax": 270,
+   "bedTemp": 70,
+   "guideCostPerKgUsd": 31.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Aero": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.21,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 210,
+   "nozzleTempMax": 260,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 41.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Basic": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 15.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Dynamic": {
+   "calculatorType": "PLA",
+   "spoolWeights": [],
+   "emptySpoolWeight": null,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 31.99,
+   "settingsSource": "bambu",
+   "spoolSource": null
+  },
+  "PLA Galaxy": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.19,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 21.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Glow": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 21.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Lite": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.4,
+   "nozzleTemp": 210,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 18.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Marble": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.22,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 21.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Matte": {
+   "calculatorType": "PLA Matte",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.32,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 15.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Metal": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.25,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 21.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Palette": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 19.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Pure": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.24,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 220,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 16.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Silk": {
+   "calculatorType": "PLA Silk",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.32,
+   "nozzleTemp": 230,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 21.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Silk+": {
+   "calculatorType": "PLA Silk",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.27,
+   "nozzleTemp": 230,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 15.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Sparkle": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 21.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Tough": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": null,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 28.99,
+   "settingsSource": "bambu",
+   "spoolSource": "bambu-filaments"
+  },
+  "PLA Tough+": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.21,
+   "nozzleTemp": 245,
+   "nozzleTempMin": 220,
+   "nozzleTempMax": 250,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 20.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Translucent": {
+   "calculatorType": "PLA",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.22,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 15.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA Wood": {
+   "calculatorType": "PLA Wood",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.21,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 21.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PLA-CF": {
+   "calculatorType": "PLA-CF",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.22,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 210,
+   "nozzleTempMax": 250,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 31.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PPA-CF": {
+   "calculatorType": "PA",
+   "spoolWeights": [],
+   "emptySpoolWeight": null,
+   "diameter": 1.75,
+   "density": 1.17,
+   "nozzleTemp": 290,
+   "nozzleTempMin": 280,
+   "nozzleTempMax": 320,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 195.99,
+   "settingsSource": "bambu",
+   "spoolSource": null
+  },
+  "PPS-CF": {
+   "calculatorType": "Other",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 320,
+   "nozzleTempMin": 310,
+   "nozzleTempMax": 340,
+   "bedTemp": 110,
+   "guideCostPerKgUsd": 169.32,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "PVA": {
+   "calculatorType": "Support",
+   "spoolWeights": [
+    500
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.27,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 210,
+   "nozzleTempMax": 250,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 73.98,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "Support for ABS": {
+   "calculatorType": "Support",
+   "spoolWeights": [
+    500
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.16,
+   "nozzleTemp": 270,
+   "nozzleTempMin": 240,
+   "nozzleTempMax": 270,
+   "bedTemp": 90,
+   "guideCostPerKgUsd": 23.98,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "Support for PA/PET": {
+   "calculatorType": "Support",
+   "spoolWeights": [
+    500
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.22,
+   "nozzleTemp": 280,
+   "nozzleTempMin": 260,
+   "nozzleTempMax": 300,
+   "bedTemp": 100,
+   "guideCostPerKgUsd": 34.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "Support for PLA": {
+   "calculatorType": "Support",
+   "spoolWeights": [
+    500
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.3,
+   "nozzleTemp": 220,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 55,
+   "guideCostPerKgUsd": 39.98,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "Support for PLA/PETG": {
+   "calculatorType": "Support",
+   "spoolWeights": [
+    500
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.19,
+   "nozzleTemp": 210,
+   "nozzleTempMin": 190,
+   "nozzleTempMax": 240,
+   "bedTemp": 60,
+   "guideCostPerKgUsd": 63.98,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "TPU 75A (2.85mm)": {
+   "calculatorType": "TPU",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 2.85,
+   "density": 1.17,
+   "nozzleTemp": 230,
+   "nozzleTempMin": null,
+   "nozzleTempMax": null,
+   "bedTemp": 30,
+   "guideCostPerKgUsd": null,
+   "settingsSource": "spoolmandb",
+   "spoolSource": "spoolmandb"
+  },
+  "TPU 85A": {
+   "calculatorType": "TPU",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.18,
+   "nozzleTemp": 225,
+   "nozzleTempMin": 200,
+   "nozzleTempMax": 240,
+   "bedTemp": 35,
+   "guideCostPerKgUsd": 41.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "TPU 90A": {
+   "calculatorType": "TPU",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.24,
+   "nozzleTemp": 225,
+   "nozzleTempMin": 200,
+   "nozzleTempMax": 240,
+   "bedTemp": 35,
+   "guideCostPerKgUsd": 38.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "TPU 95A": {
+   "calculatorType": "TPU",
+   "spoolWeights": [],
+   "emptySpoolWeight": null,
+   "diameter": 1.75,
+   "density": 1.22,
+   "nozzleTemp": 230,
+   "nozzleTempMin": 200,
+   "nozzleTempMax": 250,
+   "bedTemp": 35,
+   "guideCostPerKgUsd": 41.99,
+   "settingsSource": "bambu",
+   "spoolSource": null
+  },
+  "TPU 95A HF": {
+   "calculatorType": "TPU",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.22,
+   "nozzleTemp": 230,
+   "nozzleTempMin": 200,
+   "nozzleTempMax": 250,
+   "bedTemp": 35,
+   "guideCostPerKgUsd": 38.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  },
+  "TPU for AMS": {
+   "calculatorType": "TPU",
+   "spoolWeights": [
+    1000
+   ],
+   "emptySpoolWeight": 250,
+   "diameter": 1.75,
+   "density": 1.26,
+   "nozzleTemp": 230,
+   "nozzleTempMin": 220,
+   "nozzleTempMax": 240,
+   "bedTemp": 35,
+   "guideCostPerKgUsd": 34.99,
+   "settingsSource": "bambu",
+   "spoolSource": "spoolmandb"
+  }
+ },
+ "filaments": [
+  {
+   "brand": "Bambu Lab",
+   "code": "40601",
+   "type": "ABS",
+   "name": "Azure",
+   "colors": [
+    "#489FDF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40500",
+   "type": "ABS",
+   "name": "Bambu Green",
+   "colors": [
+    "#00AE42"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40401",
+   "type": "ABS",
+   "name": "Beige",
+   "colors": [
+    "#DFD1A7"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40101",
+   "type": "ABS",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40600",
+   "type": "ABS",
+   "name": "Blue",
+   "colors": [
+    "#0A2CA5"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40701",
+   "type": "ABS",
+   "name": "Lavender",
+   "colors": [
+    "#7248BD"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40501",
+   "type": "ABS",
+   "name": "Mint",
+   "colors": [
+    "#7AE1BF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40602",
+   "type": "ABS",
+   "name": "Navy Blue",
+   "colors": [
+    "#0C2340"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40502",
+   "type": "ABS",
+   "name": "Olive",
+   "colors": [
+    "#789D4A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40300",
+   "type": "ABS",
+   "name": "Orange",
+   "colors": [
+    "#FF6A13"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40700",
+   "type": "ABS",
+   "name": "Purple",
+   "colors": [
+    "#AF1685"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40200",
+   "type": "ABS",
+   "name": "Red",
+   "colors": [
+    "#D32941"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40102",
+   "type": "ABS",
+   "name": "Silver",
+   "colors": [
+    "#87909A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40402",
+   "type": "ABS",
+   "name": "Tangerine Yellow",
+   "colors": [
+    "#FFC72C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40100",
+   "type": "ABS",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "40400",
+   "type": "ABS",
+   "name": "Yellow",
+   "colors": [
+    "#FCE900"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41101",
+   "type": "ABS-GF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41600",
+   "type": "ABS-GF",
+   "name": "Blue",
+   "colors": [
+    "#0C3B95"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41102",
+   "type": "ABS-GF",
+   "name": "Gray",
+   "colors": [
+    "#C6C6C6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41500",
+   "type": "ABS-GF",
+   "name": "Green",
+   "colors": [
+    "#61BF36"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41300",
+   "type": "ABS-GF",
+   "name": "Orange",
+   "colors": [
+    "#F48438"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41200",
+   "type": "ABS-GF",
+   "name": "Red",
+   "colors": [
+    "#E83100"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41100",
+   "type": "ABS-GF",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "41400",
+   "type": "ABS-GF",
+   "name": "Yellow",
+   "colors": [
+    "#FFE133"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "45101",
+   "type": "ASA",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "45600",
+   "type": "ASA",
+   "name": "Blue",
+   "colors": [
+    "#2140B4"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "45102",
+   "type": "ASA",
+   "name": "Gray",
+   "colors": [
+    "#8A949E"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "45500",
+   "type": "ASA",
+   "name": "Green",
+   "colors": [
+    "#00A6A0"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "45200",
+   "type": "ASA",
+   "name": "Red",
+   "colors": [
+    "#E02928"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "45100",
+   "type": "ASA",
+   "name": "White",
+   "colors": [
+    "#FFFAF2"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "46100",
+   "type": "ASA Aero",
+   "name": "White",
+   "colors": [
+    "#F5F1DD"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "46101",
+   "type": "ASA-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72100",
+   "type": "PA6-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72104",
+   "type": "PA6-GF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72600",
+   "type": "PA6-GF",
+   "name": "Blue",
+   "colors": [
+    "#75AED8"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72800",
+   "type": "PA6-GF",
+   "name": "Brown",
+   "colors": [
+    "#5B492F"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72103",
+   "type": "PA6-GF",
+   "name": "Gray",
+   "colors": [
+    "#353533"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72500",
+   "type": "PA6-GF",
+   "name": "Lime",
+   "colors": [
+    "#C5ED48"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72200",
+   "type": "PA6-GF",
+   "name": "Orange",
+   "colors": [
+    "#FF4800"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72102",
+   "type": "PA6-GF",
+   "name": "White",
+   "colors": [
+    "#EAEAE4"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "72400",
+   "type": "PA6-GF",
+   "name": "Yellow",
+   "colors": [
+    "#FFCE00"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "70100",
+   "type": "PAHT-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "60101",
+   "type": "PC",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "60102",
+   "type": "PC",
+   "name": "Clear Black",
+   "colors": [
+    "#686865"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "60103",
+   "type": "PC",
+   "name": "Transparent",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "60100",
+   "type": "PC",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "63100",
+   "type": "PC FR",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "63102",
+   "type": "PC FR",
+   "name": "Gray",
+   "colors": [
+    "#A8A8AA"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "63101",
+   "type": "PC FR",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "71100",
+   "type": "PET-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30105",
+   "type": "PETG Basic",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": null,
+   "type": "PETG Basic",
+   "name": "Blue",
+   "colors": [
+    "#0069B1"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu-filaments"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30504",
+   "type": "PETG Basic",
+   "name": "Bright Green",
+   "colors": [
+    "#97D700"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30103",
+   "type": "PETG Basic",
+   "name": "Clear",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu-filaments"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30403",
+   "type": "PETG Basic",
+   "name": "Dark Beige",
+   "colors": [
+    "#DBC8B6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30800",
+   "type": "PETG Basic",
+   "name": "Dark Brown",
+   "colors": [
+    "#4F2C1D"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30107",
+   "type": "PETG Basic",
+   "name": "Gray",
+   "colors": [
+    "#7F7E83"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30502",
+   "type": "PETG Basic",
+   "name": "Green",
+   "colors": [
+    "#009639"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30702",
+   "type": "PETG Basic",
+   "name": "Hot Pink",
+   "colors": [
+    "#F277C6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30108",
+   "type": "PETG Basic",
+   "name": "Misty Blue",
+   "colors": [
+    "#688197"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30604",
+   "type": "PETG Basic",
+   "name": "Navy Blue",
+   "colors": [
+    "#0086D6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30301",
+   "type": "PETG Basic",
+   "name": "Orange",
+   "colors": [
+    "#FF671F"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30503",
+   "type": "PETG Basic",
+   "name": "Pine Green",
+   "colors": [
+    "#034638"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30701",
+   "type": "PETG Basic",
+   "name": "Purple",
+   "colors": [
+    "#8A75D1"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30201",
+   "type": "PETG Basic",
+   "name": "Red",
+   "colors": [
+    "#D6001C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30603",
+   "type": "PETG Basic",
+   "name": "Reflex Blue",
+   "colors": [
+    "#001489"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30404",
+   "type": "PETG Basic",
+   "name": "Sunflower Yellow",
+   "colors": [
+    "#FFB81C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30106",
+   "type": "PETG Basic",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "30402",
+   "type": "PETG Basic",
+   "name": "Yellow",
+   "colors": [
+    "#FCE300"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33102",
+   "type": "PETG HF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33600",
+   "type": "PETG HF",
+   "name": "Blue",
+   "colors": [
+    "#002E96"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33401",
+   "type": "PETG HF",
+   "name": "Cream",
+   "colors": [
+    "#F9DFB9"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33103",
+   "type": "PETG HF",
+   "name": "Dark Gray",
+   "colors": [
+    "#515151"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33502",
+   "type": "PETG HF",
+   "name": "Forest Green",
+   "colors": [
+    "#39541A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33101",
+   "type": "PETG HF",
+   "name": "Gray",
+   "colors": [
+    "#ADB1B2"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33500",
+   "type": "PETG HF",
+   "name": "Green",
+   "colors": [
+    "#00AE42"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33601",
+   "type": "PETG HF",
+   "name": "Lake Blue",
+   "colors": [
+    "#1F79E5"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33501",
+   "type": "PETG HF",
+   "name": "Lime Green",
+   "colors": [
+    "#6EE53C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33300",
+   "type": "PETG HF",
+   "name": "Orange",
+   "colors": [
+    "#F75403"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33801",
+   "type": "PETG HF",
+   "name": "Peanut Brown",
+   "colors": [
+    "#875718"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33200",
+   "type": "PETG HF",
+   "name": "Red",
+   "colors": [
+    "#BC0900"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33100",
+   "type": "PETG HF",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "33400",
+   "type": "PETG HF",
+   "name": "Yellow",
+   "colors": [
+    "#FFD00B"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35501",
+   "type": "PETG Matte",
+   "name": "Avocado Green",
+   "colors": [
+    "#BCE194"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35600",
+   "type": "PETG Matte",
+   "name": "Baby Blue",
+   "colors": [
+    "#B9D9EB"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35101",
+   "type": "PETG Matte",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35801",
+   "type": "PETG Matte",
+   "name": "Caramel",
+   "colors": [
+    "#BF9474"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35601",
+   "type": "PETG Matte",
+   "name": "Cyan",
+   "colors": [
+    "#00A9E0"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35602",
+   "type": "PETG Matte",
+   "name": "Dark Blue",
+   "colors": [
+    "#003087"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35102",
+   "type": "PETG Matte",
+   "name": "Gray",
+   "colors": [
+    "#7F7E83"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35703",
+   "type": "PETG Matte",
+   "name": "Hot Pink",
+   "colors": [
+    "#EF4A81"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35500",
+   "type": "PETG Matte",
+   "name": "Lime",
+   "colors": [
+    "#C0DF16"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35300",
+   "type": "PETG Matte",
+   "name": "Orange",
+   "colors": [
+    "#FF671F"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35700",
+   "type": "PETG Matte",
+   "name": "Pink",
+   "colors": [
+    "#FABBCB"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35200",
+   "type": "PETG Matte",
+   "name": "Red",
+   "colors": [
+    "#D6001C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35701",
+   "type": "PETG Matte",
+   "name": "Rose Beige",
+   "colors": [
+    "#F0BDA5"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35603",
+   "type": "PETG Matte",
+   "name": "Turquoise",
+   "colors": [
+    "#00C7B1"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35702",
+   "type": "PETG Matte",
+   "name": "Violet",
+   "colors": [
+    "#A7A4E0"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35100",
+   "type": "PETG Matte",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "35400",
+   "type": "PETG Matte",
+   "name": "Yellow",
+   "colors": [
+    "#FFD100"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32101",
+   "type": "PETG Translucent",
+   "name": "Clear",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32800",
+   "type": "PETG Translucent",
+   "name": "Translucent Brown",
+   "colors": [
+    "#C9A381"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32100",
+   "type": "PETG Translucent",
+   "name": "Translucent Gray",
+   "colors": [
+    "#8E8E8E"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32600",
+   "type": "PETG Translucent",
+   "name": "Translucent Light Blue",
+   "colors": [
+    "#61B0FF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32500",
+   "type": "PETG Translucent",
+   "name": "Translucent Olive",
+   "colors": [
+    "#748C45"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32300",
+   "type": "PETG Translucent",
+   "name": "Translucent Orange",
+   "colors": [
+    "#FF911A"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32200",
+   "type": "PETG Translucent",
+   "name": "Translucent Pink",
+   "colors": [
+    "#F9C1BD"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32700",
+   "type": "PETG Translucent",
+   "name": "Translucent Purple",
+   "colors": [
+    "#D6ABFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "32501",
+   "type": "PETG Translucent",
+   "name": "Translucent Teal",
+   "colors": [
+    "#77EDD7"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "31100",
+   "type": "PETG-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "31200",
+   "type": "PETG-CF",
+   "name": "Brick Red",
+   "colors": [
+    "#9F332A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "31600",
+   "type": "PETG-CF",
+   "name": "Indigo Blue",
+   "colors": [
+    "#324585"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "31500",
+   "type": "PETG-CF",
+   "name": "Malachite Green",
+   "colors": [
+    "#16B08E"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "31101",
+   "type": "PETG-CF",
+   "name": "Titan Gray",
+   "colors": [
+    "#565656"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "31700",
+   "type": "PETG-CF",
+   "name": "Violet Purple",
+   "colors": [
+    "#583061"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14103",
+   "type": "PLA Aero",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14104",
+   "type": "PLA Aero",
+   "name": "Gray",
+   "colors": [
+    "#CDCECA"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14102",
+   "type": "PLA Aero",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10900",
+   "type": "PLA Basic",
+   "name": "Arctic Whisper",
+   "colors": [
+    "#9CDBD9",
+    "#FFFFFF"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10501",
+   "type": "PLA Basic",
+   "name": "Bambu Green",
+   "colors": [
+    "#00AE42"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10201",
+   "type": "PLA Basic",
+   "name": "Beige",
+   "colors": [
+    "#F7E6DE"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10101",
+   "type": "PLA Basic",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10601",
+   "type": "PLA Basic",
+   "name": "Blue",
+   "colors": [
+    "#0A2989"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10602",
+   "type": "PLA Basic",
+   "name": "Blue Gray",
+   "colors": [
+    "#5B6579"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10905",
+   "type": "PLA Basic",
+   "name": "Blueberry Bubblegum",
+   "colors": [
+    "#6FCAEF",
+    "#8573DD"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10503",
+   "type": "PLA Basic",
+   "name": "Bright Green",
+   "colors": [
+    "#BECF00"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10801",
+   "type": "PLA Basic",
+   "name": "Bronze",
+   "colors": [
+    "#847D48"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10800",
+   "type": "PLA Basic",
+   "name": "Brown",
+   "colors": [
+    "#9D432C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10604",
+   "type": "PLA Basic",
+   "name": "Cobalt Blue",
+   "colors": [
+    "#0056B8"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10802",
+   "type": "PLA Basic",
+   "name": "Cocoa Brown",
+   "colors": [
+    "#6F5034"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10907",
+   "type": "PLA Basic",
+   "name": "Cotton Candy Cloud",
+   "colors": [
+    "#E7C1D5",
+    "#8EC9E9"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10603",
+   "type": "PLA Basic",
+   "name": "Cyan",
+   "colors": [
+    "#0086D6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10105",
+   "type": "PLA Basic",
+   "name": "Dark Gray",
+   "colors": [
+    "#545454"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10906",
+   "type": "PLA Basic",
+   "name": "Dusk Glare",
+   "colors": [
+    "#CE4406",
+    "#ED9558"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10401",
+   "type": "PLA Basic",
+   "name": "Gold",
+   "colors": [
+    "#E4BD68"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10103",
+   "type": "PLA Basic",
+   "name": "Gray",
+   "colors": [
+    "#8E9089"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10500",
+   "type": "PLA Basic",
+   "name": "Green",
+   "colors": [
+    "#005F61"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu-filaments"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10204",
+   "type": "PLA Basic",
+   "name": "Hot Pink",
+   "colors": [
+    "#F5547C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10701",
+   "type": "PLA Basic",
+   "name": "Indigo Purple",
+   "colors": [
+    "#482960"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10100",
+   "type": "PLA Basic",
+   "name": "Jade White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10104",
+   "type": "PLA Basic",
+   "name": "Light Gray",
+   "colors": [
+    "#D1D3D5"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10202",
+   "type": "PLA Basic",
+   "name": "Magenta",
+   "colors": [
+    "#EC008C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10205",
+   "type": "PLA Basic",
+   "name": "Maroon Red",
+   "colors": [
+    "#9D2235"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10904",
+   "type": "PLA Basic",
+   "name": "Mint Lime",
+   "colors": [
+    "#B6FF43",
+    "#4EC939"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10502",
+   "type": "PLA Basic",
+   "name": "Mistletoe Green",
+   "colors": [
+    "#3F8E43"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10902",
+   "type": "PLA Basic",
+   "name": "Ocean to Meadow",
+   "colors": [
+    "#307FE2",
+    "#54FF9B"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10300",
+   "type": "PLA Basic",
+   "name": "Orange",
+   "colors": [
+    "#FF6A13"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10203",
+   "type": "PLA Basic",
+   "name": "Pink",
+   "colors": [
+    "#F55A74"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10903",
+   "type": "PLA Basic",
+   "name": "Pink Citrus",
+   "colors": [
+    "#F78F77",
+    "#E4505A"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10301",
+   "type": "PLA Basic",
+   "name": "Pumpkin Orange",
+   "colors": [
+    "#FF9016"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10700",
+   "type": "PLA Basic",
+   "name": "Purple",
+   "colors": [
+    "#5E43B7"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10200",
+   "type": "PLA Basic",
+   "name": "Red",
+   "colors": [
+    "#C12E1F"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10102",
+   "type": "PLA Basic",
+   "name": "Silver",
+   "colors": [
+    "#A6A9AA"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10901",
+   "type": "PLA Basic",
+   "name": "Solar Breeze",
+   "colors": [
+    "#E94B3C",
+    "#FFFFFF"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10402",
+   "type": "PLA Basic",
+   "name": "Sunflower Yellow",
+   "colors": [
+    "#FEC600"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10605",
+   "type": "PLA Basic",
+   "name": "Turquoise",
+   "colors": [
+    "#00B1B7"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "10400",
+   "type": "PLA Basic",
+   "name": "Yellow",
+   "colors": [
+    "#F4EE2A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "15100",
+   "type": "PLA Dynamic",
+   "name": "UV Color Changing - White to Coral",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13203",
+   "type": "PLA Galaxy",
+   "name": "Brown",
+   "colors": [
+    "#684A43"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13503",
+   "type": "PLA Galaxy",
+   "name": "Green",
+   "colors": [
+    "#3B665E"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13504",
+   "type": "PLA Galaxy",
+   "name": "Nebulae",
+   "colors": [
+    "#424379"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13602",
+   "type": "PLA Galaxy",
+   "name": "Purple",
+   "colors": [
+    "#594177"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "15600",
+   "type": "PLA Glow",
+   "name": "Glow Blue",
+   "colors": [
+    "#7AC0E9"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "15500",
+   "type": "PLA Glow",
+   "name": "Glow Green",
+   "colors": [
+    "#A1FFAC"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "15300",
+   "type": "PLA Glow",
+   "name": "Glow Orange",
+   "colors": [
+    "#FF9D5B"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "15200",
+   "type": "PLA Glow",
+   "name": "Glow Pink",
+   "colors": [
+    "#F17B8F"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "15400",
+   "type": "PLA Glow",
+   "name": "Glow Yellow",
+   "colors": [
+    "#F8FF80"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16100",
+   "type": "PLA Lite",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16601",
+   "type": "PLA Lite",
+   "name": "Blue",
+   "colors": [
+    "#004EA8"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16800",
+   "type": "PLA Lite",
+   "name": "Cocoa Brown",
+   "colors": [
+    "#745335"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16600",
+   "type": "PLA Lite",
+   "name": "Cyan",
+   "colors": [
+    "#4DAFDA"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16102",
+   "type": "PLA Lite",
+   "name": "Dark Gray",
+   "colors": [
+    "#8C8B8C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16101",
+   "type": "PLA Lite",
+   "name": "Gray",
+   "colors": [
+    "#999D9D"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16501",
+   "type": "PLA Lite",
+   "name": "Green",
+   "colors": [
+    "#00BB31"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16700",
+   "type": "PLA Lite",
+   "name": "Matte Beige",
+   "colors": [
+    "#ECC3B2"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16301",
+   "type": "PLA Lite",
+   "name": "Orange",
+   "colors": [
+    "#FF671F"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16200",
+   "type": "PLA Lite",
+   "name": "Red",
+   "colors": [
+    "#C6001A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16401",
+   "type": "PLA Lite",
+   "name": "Sunflower Yellow",
+   "colors": [
+    "#FFB549"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16103",
+   "type": "PLA Lite",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "16400",
+   "type": "PLA Lite",
+   "name": "Yellow",
+   "colors": [
+    "#EFE255"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13201",
+   "type": "PLA Marble",
+   "name": "Red Granite",
+   "colors": [
+    "#AD4E38"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13103",
+   "type": "PLA Marble",
+   "name": "White Marble",
+   "colors": [
+    "#F7F3F0"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11502",
+   "type": "PLA Matte",
+   "name": "Apple Green",
+   "colors": [
+    "#C2E189"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11102",
+   "type": "PLA Matte",
+   "name": "Ash Gray",
+   "colors": [
+    "#9B9EA0"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11103",
+   "type": "PLA Matte",
+   "name": "Bone White",
+   "colors": [
+    "#CBC6B8"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11803",
+   "type": "PLA Matte",
+   "name": "Caramel",
+   "colors": [
+    "#AE835B"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11101",
+   "type": "PLA Matte",
+   "name": "Charcoal",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11602",
+   "type": "PLA Matte",
+   "name": "Dark Blue",
+   "colors": [
+    "#042F56"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11801",
+   "type": "PLA Matte",
+   "name": "Dark Brown",
+   "colors": [
+    "#7D6556"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11802",
+   "type": "PLA Matte",
+   "name": "Dark Chocolate",
+   "colors": [
+    "#4D3324"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11501",
+   "type": "PLA Matte",
+   "name": "Dark Green",
+   "colors": [
+    "#68724D"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11202",
+   "type": "PLA Matte",
+   "name": "Dark Red",
+   "colors": [
+    "#BB3D43"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11401",
+   "type": "PLA Matte",
+   "name": "Desert Tan",
+   "colors": [
+    "#E8DBB7"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11500",
+   "type": "PLA Matte",
+   "name": "Grass Green",
+   "colors": [
+    "#61C680"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11601",
+   "type": "PLA Matte",
+   "name": "Ice Blue",
+   "colors": [
+    "#A3D8E1"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11100",
+   "type": "PLA Matte",
+   "name": "Ivory White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11800",
+   "type": "PLA Matte",
+   "name": "Latte Brown",
+   "colors": [
+    "#D3B7A7"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11400",
+   "type": "PLA Matte",
+   "name": "Lemon Yellow",
+   "colors": [
+    "#F7D959"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11700",
+   "type": "PLA Matte",
+   "name": "Lilac Purple",
+   "colors": [
+    "#AE96D4"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11300",
+   "type": "PLA Matte",
+   "name": "Mandarin Orange",
+   "colors": [
+    "#F99963"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11600",
+   "type": "PLA Matte",
+   "name": "Marine Blue",
+   "colors": [
+    "#0078BF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11104",
+   "type": "PLA Matte",
+   "name": "Nardo Gray",
+   "colors": [
+    "#757575"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11204",
+   "type": "PLA Matte",
+   "name": "Plum",
+   "colors": [
+    "#950051"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11201",
+   "type": "PLA Matte",
+   "name": "Sakura Pink",
+   "colors": [
+    "#E8AFCF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11200",
+   "type": "PLA Matte",
+   "name": "Scarlet Red",
+   "colors": [
+    "#DE4343"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11603",
+   "type": "PLA Matte",
+   "name": "Sky Blue",
+   "colors": [
+    "#56B7E6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "11203",
+   "type": "PLA Matte",
+   "name": "Terracotta",
+   "colors": [
+    "#B15533"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13600",
+   "type": "PLA Metal",
+   "name": "Cobalt Blue Metallic",
+   "colors": [
+    "#39699E"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13800",
+   "type": "PLA Metal",
+   "name": "Copper Brown Metallic",
+   "colors": [
+    "#AA6443"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13400",
+   "type": "PLA Metal",
+   "name": "Iridium Gold Metallic",
+   "colors": [
+    "#B39B84"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13100",
+   "type": "PLA Metal",
+   "name": "Iron Gray Metallic",
+   "colors": [
+    "#43403D"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13500",
+   "type": "PLA Metal",
+   "name": "Oxide Green Metallic",
+   "colors": [
+    "#1D7C6A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "18600",
+   "type": "PLA Palette",
+   "name": "Cyan",
+   "colors": [
+    "#0090DA"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "18101",
+   "type": "PLA Palette",
+   "name": "Key",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "18200",
+   "type": "PLA Palette",
+   "name": "Magenta",
+   "colors": [
+    "#E24585"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "18100",
+   "type": "PLA Palette",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "18400",
+   "type": "PLA Palette",
+   "name": "Yellow",
+   "colors": [
+    "#FCE300"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "17101",
+   "type": "PLA Pure",
+   "name": "Absolute Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "17300",
+   "type": "PLA Pure",
+   "name": "Apricot",
+   "colors": [
+    "#FFB673"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "17600",
+   "type": "PLA Pure",
+   "name": "Baby Blue",
+   "colors": [
+    "#A4DBE8"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "17200",
+   "type": "PLA Pure",
+   "name": "Milky Pink",
+   "colors": [
+    "#F7CED7"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "17100",
+   "type": "PLA Pure",
+   "name": "Pure White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13909",
+   "type": "PLA Silk",
+   "name": "Aurora Purple",
+   "colors": [
+    "#7F3696",
+    "#006EC9"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13601",
+   "type": "PLA Silk",
+   "name": "Blue",
+   "colors": [
+    "#147BD1"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13904",
+   "type": "PLA Silk",
+   "name": "Blue Hawaii",
+   "colors": [
+    "#418FDE",
+    "#70C884"
+   ],
+   "pattern": "multicolor",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13300",
+   "type": "PLA Silk",
+   "name": "Copper",
+   "colors": [
+    "#5E4B3C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13912",
+   "type": "PLA Silk",
+   "name": "Dawn Radiance",
+   "colors": [
+    "#EC984C",
+    "#6CD4BC",
+    "#A66EB9",
+    "#D87694"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13901",
+   "type": "PLA Silk",
+   "name": "Gilded Rose",
+   "colors": [
+    "#FF9425",
+    "#C16784"
+   ],
+   "pattern": "multicolor",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13401",
+   "type": "PLA Silk",
+   "name": "Gold",
+   "colors": [
+    "#E5B03D"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13502",
+   "type": "PLA Silk",
+   "name": "Green",
+   "colors": [
+    "#4CE4A0"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13902",
+   "type": "PLA Silk",
+   "name": "Midnight Blaze",
+   "colors": [
+    "#0047BB",
+    "#7D1B49"
+   ],
+   "pattern": "multicolor",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13913",
+   "type": "PLA Silk",
+   "name": "Mystic Magenta",
+   "colors": [
+    "#720062",
+    "#3A913F"
+   ],
+   "pattern": "multicolor",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13903",
+   "type": "PLA Silk",
+   "name": "Neon City",
+   "colors": [
+    "#0047BB",
+    "#BB22A3"
+   ],
+   "pattern": "multicolor",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13916",
+   "type": "PLA Silk",
+   "name": "Phantom Blue",
+   "colors": [
+    "#00629B",
+    "#000000"
+   ],
+   "pattern": "multicolor",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13202",
+   "type": "PLA Silk",
+   "name": "Pink",
+   "colors": [
+    "#EEB1C1"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13701",
+   "type": "PLA Silk",
+   "name": "Purple",
+   "colors": [
+    "#854CE4"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13104",
+   "type": "PLA Silk",
+   "name": "Silver",
+   "colors": [
+    "#EAECEB"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13906",
+   "type": "PLA Silk",
+   "name": "South Beach",
+   "colors": [
+    "#F772A4",
+    "#00918B"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13905",
+   "type": "PLA Silk",
+   "name": "Velvet Eclipse (Black-Red)",
+   "colors": [
+    "#000000",
+    "#A34342"
+   ],
+   "pattern": "multicolor",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13105",
+   "type": "PLA Silk",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13603",
+   "type": "PLA Silk+",
+   "name": "Baby Blue",
+   "colors": [
+    "#A8C6EE"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13604",
+   "type": "PLA Silk+",
+   "name": "Blue",
+   "colors": [
+    "#008BDA"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13506",
+   "type": "PLA Silk+",
+   "name": "Candy Green",
+   "colors": [
+    "#018814"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13205",
+   "type": "PLA Silk+",
+   "name": "Candy Red",
+   "colors": [
+    "#D02727"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13404",
+   "type": "PLA Silk+",
+   "name": "Champagne",
+   "colors": [
+    "#F3CFB2"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13405",
+   "type": "PLA Silk+",
+   "name": "Gold",
+   "colors": [
+    "#F4A925"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13507",
+   "type": "PLA Silk+",
+   "name": "Mint",
+   "colors": [
+    "#96DCB9"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13207",
+   "type": "PLA Silk+",
+   "name": "Pink",
+   "colors": [
+    "#F7ADA6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13702",
+   "type": "PLA Silk+",
+   "name": "Purple",
+   "colors": [
+    "#8671CB"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13206",
+   "type": "PLA Silk+",
+   "name": "Rose Gold",
+   "colors": [
+    "#BA9594"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13109",
+   "type": "PLA Silk+",
+   "name": "Silver",
+   "colors": [
+    "#C8C8C8"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13108",
+   "type": "PLA Silk+",
+   "name": "Titan Gray",
+   "colors": [
+    "#5F6367"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13110",
+   "type": "PLA Silk+",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13501",
+   "type": "PLA Sparkle",
+   "name": "Alpine Green Sparkle",
+   "colors": [
+    "#3F5443"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13402",
+   "type": "PLA Sparkle",
+   "name": "Classic Gold Sparkle",
+   "colors": [
+    "#CEA629"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13200",
+   "type": "PLA Sparkle",
+   "name": "Crimson Red Sparkle",
+   "colors": [
+    "#792B36"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13101",
+   "type": "PLA Sparkle",
+   "name": "Onyx Black Sparkle",
+   "colors": [
+    "#2D2B28"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13700",
+   "type": "PLA Sparkle",
+   "name": "Royal Purple Sparkle",
+   "colors": [
+    "#483D8B"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13102",
+   "type": "PLA Sparkle",
+   "name": "Slate Gray Sparkle",
+   "colors": [
+    "#8E9089"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12101",
+   "type": "PLA Tough",
+   "name": "Black",
+   "colors": [
+    "#25282A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12102",
+   "type": "PLA Tough",
+   "name": "Gray",
+   "colors": [
+    "#515A6C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12700",
+   "type": "PLA Tough",
+   "name": "Lavender Blue",
+   "colors": [
+    "#6667AB"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12600",
+   "type": "PLA Tough",
+   "name": "Light Blue",
+   "colors": [
+    "#0085AD"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12300",
+   "type": "PLA Tough",
+   "name": "Orange",
+   "colors": [
+    "#FF7F41"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12500",
+   "type": "PLA Tough",
+   "name": "Pine Green",
+   "colors": [
+    "#00482B"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12103",
+   "type": "PLA Tough",
+   "name": "Silver",
+   "colors": [
+    "#898D8D"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12200",
+   "type": "PLA Tough",
+   "name": "Vermilion Red",
+   "colors": [
+    "#DD3C22"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12100",
+   "type": "PLA Tough",
+   "name": "White",
+   "colors": [
+    "#F9F7F4"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12400",
+   "type": "PLA Tough",
+   "name": "Yellow",
+   "colors": [
+    "#FEDB00"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12104",
+   "type": "PLA Tough+",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12601",
+   "type": "PLA Tough+",
+   "name": "Cyan",
+   "colors": [
+    "#009BD8"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12105",
+   "type": "PLA Tough+",
+   "name": "Gray",
+   "colors": [
+    "#AFB1AE"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12301",
+   "type": "PLA Tough+",
+   "name": "Orange",
+   "colors": [
+    "#DC3A27"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12106",
+   "type": "PLA Tough+",
+   "name": "Silver",
+   "colors": [
+    "#959698"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12107",
+   "type": "PLA Tough+",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "12401",
+   "type": "PLA Tough+",
+   "name": "Yellow",
+   "colors": [
+    "#F4D53F"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13611",
+   "type": "PLA Translucent",
+   "name": "Blue",
+   "colors": [
+    "#0047BB"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13211",
+   "type": "PLA Translucent",
+   "name": "Cherry Pink",
+   "colors": [
+    "#F5B6CD"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13610",
+   "type": "PLA Translucent",
+   "name": "Ice Blue",
+   "colors": [
+    "#B8CDE9"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13711",
+   "type": "PLA Translucent",
+   "name": "Lavender",
+   "colors": [
+    "#B8ACD6"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13510",
+   "type": "PLA Translucent",
+   "name": "Light Jade",
+   "colors": [
+    "#96D8AF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13410",
+   "type": "PLA Translucent",
+   "name": "Mellow Yellow",
+   "colors": [
+    "#F5DBAB"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13301",
+   "type": "PLA Translucent",
+   "name": "Orange",
+   "colors": [
+    "#F74E02"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13710",
+   "type": "PLA Translucent",
+   "name": "Purple",
+   "colors": [
+    "#8344B0"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13210",
+   "type": "PLA Translucent",
+   "name": "Red",
+   "colors": [
+    "#B50011"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13612",
+   "type": "PLA Translucent",
+   "name": "Teal",
+   "colors": [
+    "#009FA1"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13107",
+   "type": "PLA Wood",
+   "name": "Black Walnut",
+   "colors": [
+    "#4F3F24"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13505",
+   "type": "PLA Wood",
+   "name": "Classic Birch",
+   "colors": [
+    "#918669"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13801",
+   "type": "PLA Wood",
+   "name": "Clay Brown",
+   "colors": [
+    "#995F11"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13403",
+   "type": "PLA Wood",
+   "name": "Ochre Yellow",
+   "colors": [
+    "#C98935"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13204",
+   "type": "PLA Wood",
+   "name": "Rosewood",
+   "colors": [
+    "#4C241C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "13106",
+   "type": "PLA Wood",
+   "name": "White Oak",
+   "colors": [
+    "#D6CCA3"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14100",
+   "type": "PLA-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14200",
+   "type": "PLA-CF",
+   "name": "Burgundy Red",
+   "colors": [
+    "#951E23"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14700",
+   "type": "PLA-CF",
+   "name": "Iris Purple",
+   "colors": [
+    "#69398E"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14600",
+   "type": "PLA-CF",
+   "name": "Jeans Blue",
+   "colors": [
+    "#6E88BC"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14101",
+   "type": "PLA-CF",
+   "name": "Lava Gray",
+   "colors": [
+    "#4D5054"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14500",
+   "type": "PLA-CF",
+   "name": "Matcha Green",
+   "colors": [
+    "#5C9748"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "14601",
+   "type": "PLA-CF",
+   "name": "Royal Blue",
+   "colors": [
+    "#2842AD"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "73100",
+   "type": "PPA-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "76100",
+   "type": "PPS-CF",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "66400",
+   "type": "PVA",
+   "name": "Clear",
+   "colors": [
+    "#F0F1A8"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "66100",
+   "type": "Support for ABS",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "65500",
+   "type": "Support for PA/PET",
+   "name": "Green",
+   "colors": [
+    "#C0DF16"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "65104",
+   "type": "Support for PLA",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "65103",
+   "type": "Support for PLA/PETG",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "65102",
+   "type": "Support for PLA/PETG",
+   "name": "Nature",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56100",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56600",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Cyan",
+   "colors": [
+    "#00A3E1"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56500",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Dark Green",
+   "colors": [
+    "#617354"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56401",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Dark Ivory",
+   "colors": [
+    "#F1E6B2"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56501",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Grass Green",
+   "colors": [
+    "#7CCC6C"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56400",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Lemon Yellow",
+   "colors": [
+    "#FBDB65"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56300",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Mandarin Orange",
+   "colors": [
+    "#FFA06A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56701",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Pink",
+   "colors": [
+    "#FABBCB"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56700",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Purple",
+   "colors": [
+    "#AD96DC"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "56200",
+   "type": "TPU 75A (2.85mm)",
+   "name": "Red",
+   "colors": [
+    "#E4002B"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51107",
+   "type": "TPU 85A",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51500",
+   "type": "TPU 85A",
+   "name": "Light Cyan",
+   "colors": [
+    "#C3E2D6"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51501",
+   "type": "TPU 85A",
+   "name": "Lime Green",
+   "colors": [
+    "#CDEA80"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51305",
+   "type": "TPU 85A",
+   "name": "Neon Orange",
+   "colors": [
+    "#F68B1B"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51201",
+   "type": "TPU 85A",
+   "name": "Rose Beige/Flesh",
+   "colors": [
+    "#F3CFB2"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51103",
+   "type": "TPU 90A",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51901",
+   "type": "TPU 90A",
+   "name": "Blaze",
+   "colors": [
+    "#D21B3C",
+    "#F1AAA8"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51800",
+   "type": "TPU 90A",
+   "name": "Cocoa Brown",
+   "colors": [
+    "#5C4738"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51601",
+   "type": "TPU 90A",
+   "name": "Crystal Blue",
+   "colors": [
+    "#7EB4E1"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51900",
+   "type": "TPU 90A",
+   "name": "Frozen",
+   "colors": [
+    "#40B6E4",
+    "#FFFFFF"
+   ],
+   "pattern": "gradient",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51700",
+   "type": "TPU 90A",
+   "name": "Grape Jelly",
+   "colors": [
+    "#D6ABFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": true,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51106",
+   "type": "TPU 90A",
+   "name": "Quicksilver",
+   "colors": [
+    "#9EA2A2"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51105",
+   "type": "TPU 90A",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "50101",
+   "type": "TPU 95A",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "50100",
+   "type": "TPU 95A",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51100",
+   "type": "TPU 95A HF",
+   "name": "Black",
+   "colors": [
+    "#101820"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51600",
+   "type": "TPU 95A HF",
+   "name": "Blue",
+   "colors": [
+    "#0072CE"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51101",
+   "type": "TPU 95A HF",
+   "name": "Gray",
+   "colors": [
+    "#898D8D"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51200",
+   "type": "TPU 95A HF",
+   "name": "Red",
+   "colors": [
+    "#C8102E"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51102",
+   "type": "TPU 95A HF",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "51400",
+   "type": "TPU 95A HF",
+   "name": "Yellow",
+   "colors": [
+    "#F3E600"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "53101",
+   "type": "TPU for AMS",
+   "name": "Black",
+   "colors": [
+    "#000000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "53600",
+   "type": "TPU for AMS",
+   "name": "Blue",
+   "colors": [
+    "#5898DD"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "53102",
+   "type": "TPU for AMS",
+   "name": "Gray",
+   "colors": [
+    "#939393"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "53500",
+   "type": "TPU for AMS",
+   "name": "Neon Green",
+   "colors": [
+    "#90FF1A"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "53200",
+   "type": "TPU for AMS",
+   "name": "Red",
+   "colors": [
+    "#ED0000"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "53100",
+   "type": "TPU for AMS",
+   "name": "White",
+   "colors": [
+    "#FFFFFF"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  },
+  {
+   "brand": "Bambu Lab",
+   "code": "53400",
+   "type": "TPU for AMS",
+   "name": "Yellow",
+   "colors": [
+    "#F9EF41"
+   ],
+   "pattern": "solid",
+   "seeThrough": false,
+   "source": "bambu"
+  }
+ ]
+}

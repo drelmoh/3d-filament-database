@@ -1,0 +1,346 @@
+brand,code,type,name,colors,pattern,seeThrough,calculatorType,spoolWeights,emptySpoolWeight,diameter,density,nozzleTemp,nozzleTempMin,nozzleTempMax,bedTemp,guideCostPerKgUsd,source
+Bambu Lab,40601,ABS,Azure,#489FDF,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40500,ABS,Bambu Green,#00AE42,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40401,ABS,Beige,#DFD1A7,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40101,ABS,Black,#000000,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40600,ABS,Blue,#0A2CA5,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40701,ABS,Lavender,#7248BD,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40501,ABS,Mint,#7AE1BF,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40602,ABS,Navy Blue,#0C2340,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40502,ABS,Olive,#789D4A,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40300,ABS,Orange,#FF6A13,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40700,ABS,Purple,#AF1685,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40200,ABS,Red,#D32941,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40102,ABS,Silver,#87909A,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40402,ABS,Tangerine Yellow,#FFC72C,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40100,ABS,White,#FFFFFF,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,40400,ABS,Yellow,#FCE900,solid,False,ABS,1000,250,1.75,1.04,270,240,280,90,15.99,bambu
+Bambu Lab,41101,ABS-GF,Black,#000000,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,41600,ABS-GF,Blue,#0C3B95,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,41102,ABS-GF,Gray,#C6C6C6,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,41500,ABS-GF,Green,#61BF36,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,41300,ABS-GF,Orange,#F48438,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,41200,ABS-GF,Red,#E83100,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,41100,ABS-GF,White,#FFFFFF,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,41400,ABS-GF,Yellow,#FFE133,solid,False,ABS,1000,250,1.75,1.08,270,240,280,90,26.99,bambu
+Bambu Lab,45101,ASA,Black,#000000,solid,False,ASA,1000,250,1.75,1.05,270,240,280,100,26.99,bambu
+Bambu Lab,45600,ASA,Blue,#2140B4,solid,False,ASA,1000,250,1.75,1.05,270,240,280,100,26.99,bambu
+Bambu Lab,45102,ASA,Gray,#8A949E,solid,False,ASA,1000,250,1.75,1.05,270,240,280,100,26.99,bambu
+Bambu Lab,45500,ASA,Green,#00A6A0,solid,False,ASA,1000,250,1.75,1.05,270,240,280,100,26.99,bambu
+Bambu Lab,45200,ASA,Red,#E02928,solid,False,ASA,1000,250,1.75,1.05,270,240,280,100,26.99,bambu
+Bambu Lab,45100,ASA,White,#FFFAF2,solid,False,ASA,1000,250,1.75,1.05,270,240,280,100,26.99,bambu
+Bambu Lab,46100,ASA Aero,White,#F5F1DD,solid,False,ASA,1000,250,1.75,0.99,270,240,280,90,46.99,bambu
+Bambu Lab,46101,ASA-CF,Black,#000000,solid,False,ASA,1000,250,1.75,1.02,275,250,280,100,33.99,bambu
+Bambu Lab,72100,PA6-CF,Black,#000000,solid,False,PA,500 or 1000,250,1.75,1.1,275,260,300,100,76.99,bambu
+Bambu Lab,72104,PA6-GF,Black,#000000,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,72600,PA6-GF,Blue,#75AED8,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,72800,PA6-GF,Brown,#5B492F,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,72103,PA6-GF,Gray,#353533,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,72500,PA6-GF,Lime,#C5ED48,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,72200,PA6-GF,Orange,#FF4800,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,72102,PA6-GF,White,#EAEAE4,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,72400,PA6-GF,Yellow,#FFCE00,solid,False,PA,1000,250,1.75,1.14,290,260,300,100,56.99,bambu
+Bambu Lab,70100,PAHT-CF,Black,#000000,solid,False,PA,500 or 1000,250,1.75,1.06,290,260,300,100,91.99,bambu
+Bambu Lab,60101,PC,Black,#000000,solid,False,PC,1000,250,1.75,1.185,280,260,290,110,36.99,bambu
+Bambu Lab,60102,PC,Clear Black,#686865,solid,True,PC,1000,250,1.75,1.185,280,260,290,110,36.99,bambu
+Bambu Lab,60103,PC,Transparent,#FFFFFF,solid,True,PC,1000,250,1.75,1.185,280,260,290,110,36.99,bambu
+Bambu Lab,60100,PC,White,#FFFFFF,solid,False,PC,1000,250,1.75,1.185,280,260,290,110,36.99,bambu
+Bambu Lab,63100,PC FR,Black,#000000,solid,False,PC,1000,250,1.75,1.19,280,260,290,110,51.99,bambu
+Bambu Lab,63102,PC FR,Gray,#A8A8AA,solid,False,PC,1000,250,1.75,1.19,280,260,290,110,51.99,bambu
+Bambu Lab,63101,PC FR,White,#FFFFFF,solid,False,PC,1000,250,1.75,1.19,280,260,290,110,51.99,bambu
+Bambu Lab,71100,PET-CF,Black,#000000,solid,False,Other,500 or 1000,250,1.75,1.29,270,260,290,100,81.99,bambu
+Bambu Lab,30105,PETG Basic,Black,#000000,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,,PETG Basic,Blue,#0069B1,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu-filaments
+Bambu Lab,30504,PETG Basic,Bright Green,#97D700,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30103,PETG Basic,Clear,#FFFFFF,solid,True,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu-filaments
+Bambu Lab,30403,PETG Basic,Dark Beige,#DBC8B6,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30800,PETG Basic,Dark Brown,#4F2C1D,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30107,PETG Basic,Gray,#7F7E83,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30502,PETG Basic,Green,#009639,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30702,PETG Basic,Hot Pink,#F277C6,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30108,PETG Basic,Misty Blue,#688197,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30604,PETG Basic,Navy Blue,#0086D6,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30301,PETG Basic,Orange,#FF671F,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30503,PETG Basic,Pine Green,#034638,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30701,PETG Basic,Purple,#8A75D1,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30201,PETG Basic,Red,#D6001C,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30603,PETG Basic,Reflex Blue,#001489,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30404,PETG Basic,Sunflower Yellow,#FFB81C,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30106,PETG Basic,White,#FFFFFF,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,30402,PETG Basic,Yellow,#FCE300,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,33102,PETG HF,Black,#000000,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33600,PETG HF,Blue,#002E96,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33401,PETG HF,Cream,#F9DFB9,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33103,PETG HF,Dark Gray,#515151,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33502,PETG HF,Forest Green,#39541A,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33101,PETG HF,Gray,#ADB1B2,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33500,PETG HF,Green,#00AE42,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33601,PETG HF,Lake Blue,#1F79E5,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33501,PETG HF,Lime Green,#6EE53C,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33300,PETG HF,Orange,#F75403,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33801,PETG HF,Peanut Brown,#875718,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33200,PETG HF,Red,#BC0900,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33100,PETG HF,White,#FFFFFF,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,33400,PETG HF,Yellow,#FFD00B,solid,False,PETG,1000,250,1.75,1.28,245,230,270,70,15.99,bambu
+Bambu Lab,35501,PETG Matte,Avocado Green,#BCE194,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35600,PETG Matte,Baby Blue,#B9D9EB,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35101,PETG Matte,Black,#000000,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35801,PETG Matte,Caramel,#BF9474,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35601,PETG Matte,Cyan,#00A9E0,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35602,PETG Matte,Dark Blue,#003087,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35102,PETG Matte,Gray,#7F7E83,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35703,PETG Matte,Hot Pink,#EF4A81,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35500,PETG Matte,Lime,#C0DF16,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35300,PETG Matte,Orange,#FF671F,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35700,PETG Matte,Pink,#FABBCB,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35200,PETG Matte,Red,#D6001C,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35701,PETG Matte,Rose Beige,#F0BDA5,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35603,PETG Matte,Turquoise,#00C7B1,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35702,PETG Matte,Violet,#A7A4E0,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35100,PETG Matte,White,#FFFFFF,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,35400,PETG Matte,Yellow,#FFD100,solid,False,PETG,1000,250,1.75,1.25,255,230,270,70,13.99,bambu
+Bambu Lab,32101,PETG Translucent,Clear,#FFFFFF,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32800,PETG Translucent,Translucent Brown,#C9A381,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32100,PETG Translucent,Translucent Gray,#8E8E8E,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32600,PETG Translucent,Translucent Light Blue,#61B0FF,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32500,PETG Translucent,Translucent Olive,#748C45,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32300,PETG Translucent,Translucent Orange,#FF911A,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32200,PETG Translucent,Translucent Pink,#F9C1BD,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32700,PETG Translucent,Translucent Purple,#D6ABFF,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,32501,PETG Translucent,Translucent Teal,#77EDD7,solid,True,PETG,1000,250,1.75,1.25,245,230,270,70,15.99,bambu
+Bambu Lab,31100,PETG-CF,Black,#000000,solid,False,PETG-CF,1000,250,1.75,1.25,255,240,270,70,31.99,bambu
+Bambu Lab,31200,PETG-CF,Brick Red,#9F332A,solid,False,PETG-CF,1000,250,1.75,1.25,255,240,270,70,31.99,bambu
+Bambu Lab,31600,PETG-CF,Indigo Blue,#324585,solid,False,PETG-CF,1000,250,1.75,1.25,255,240,270,70,31.99,bambu
+Bambu Lab,31500,PETG-CF,Malachite Green,#16B08E,solid,False,PETG-CF,1000,250,1.75,1.25,255,240,270,70,31.99,bambu
+Bambu Lab,31101,PETG-CF,Titan Gray,#565656,solid,False,PETG-CF,1000,250,1.75,1.25,255,240,270,70,31.99,bambu
+Bambu Lab,31700,PETG-CF,Violet Purple,#583061,solid,False,PETG-CF,1000,250,1.75,1.25,255,240,270,70,31.99,bambu
+Bambu Lab,14103,PLA Aero,Black,#000000,solid,False,PLA,1000,250,1.75,1.21,220,210,260,55,41.99,bambu
+Bambu Lab,14104,PLA Aero,Gray,#CDCECA,solid,False,PLA,1000,250,1.75,1.21,220,210,260,55,41.99,bambu
+Bambu Lab,14102,PLA Aero,White,#FFFFFF,solid,False,PLA,1000,250,1.75,1.21,220,210,260,55,41.99,bambu
+Bambu Lab,10900,PLA Basic,Arctic Whisper,#9CDBD9 #FFFFFF,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10501,PLA Basic,Bambu Green,#00AE42,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10201,PLA Basic,Beige,#F7E6DE,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10101,PLA Basic,Black,#000000,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10601,PLA Basic,Blue,#0A2989,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10602,PLA Basic,Blue Gray,#5B6579,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10905,PLA Basic,Blueberry Bubblegum,#6FCAEF #8573DD,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10503,PLA Basic,Bright Green,#BECF00,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10801,PLA Basic,Bronze,#847D48,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10800,PLA Basic,Brown,#9D432C,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10604,PLA Basic,Cobalt Blue,#0056B8,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10802,PLA Basic,Cocoa Brown,#6F5034,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10907,PLA Basic,Cotton Candy Cloud,#E7C1D5 #8EC9E9,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10603,PLA Basic,Cyan,#0086D6,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10105,PLA Basic,Dark Gray,#545454,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10906,PLA Basic,Dusk Glare,#CE4406 #ED9558,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10401,PLA Basic,Gold,#E4BD68,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10103,PLA Basic,Gray,#8E9089,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10500,PLA Basic,Green,#005F61,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu-filaments
+Bambu Lab,10204,PLA Basic,Hot Pink,#F5547C,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10701,PLA Basic,Indigo Purple,#482960,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10100,PLA Basic,Jade White,#FFFFFF,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10104,PLA Basic,Light Gray,#D1D3D5,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10202,PLA Basic,Magenta,#EC008C,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10205,PLA Basic,Maroon Red,#9D2235,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10904,PLA Basic,Mint Lime,#B6FF43 #4EC939,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10502,PLA Basic,Mistletoe Green,#3F8E43,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10902,PLA Basic,Ocean to Meadow,#307FE2 #54FF9B,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10300,PLA Basic,Orange,#FF6A13,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10203,PLA Basic,Pink,#F55A74,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10903,PLA Basic,Pink Citrus,#F78F77 #E4505A,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10301,PLA Basic,Pumpkin Orange,#FF9016,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10700,PLA Basic,Purple,#5E43B7,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10200,PLA Basic,Red,#C12E1F,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10102,PLA Basic,Silver,#A6A9AA,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10901,PLA Basic,Solar Breeze,#E94B3C #FFFFFF,gradient,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10402,PLA Basic,Sunflower Yellow,#FEC600,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10605,PLA Basic,Turquoise,#00B1B7,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,10400,PLA Basic,Yellow,#F4EE2A,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,15.99,bambu
+Bambu Lab,15100,PLA Dynamic,UV Color Changing - White to Coral,#FFFFFF,solid,False,PLA,,,1.75,1.26,220,190,240,55,31.99,bambu
+Bambu Lab,13203,PLA Galaxy,Brown,#684A43,solid,False,PLA,1000,250,1.75,1.19,220,190,240,55,21.99,bambu
+Bambu Lab,13503,PLA Galaxy,Green,#3B665E,solid,False,PLA,1000,250,1.75,1.19,220,190,240,55,21.99,bambu
+Bambu Lab,13504,PLA Galaxy,Nebulae,#424379,solid,False,PLA,1000,250,1.75,1.19,220,190,240,55,21.99,bambu
+Bambu Lab,13602,PLA Galaxy,Purple,#594177,solid,False,PLA,1000,250,1.75,1.19,220,190,240,55,21.99,bambu
+Bambu Lab,15600,PLA Glow,Glow Blue,#7AC0E9,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,15500,PLA Glow,Glow Green,#A1FFAC,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,15300,PLA Glow,Glow Orange,#FF9D5B,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,15200,PLA Glow,Glow Pink,#F17B8F,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,15400,PLA Glow,Glow Yellow,#F8FF80,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,16100,PLA Lite,Black,#000000,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16601,PLA Lite,Blue,#004EA8,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16800,PLA Lite,Cocoa Brown,#745335,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16600,PLA Lite,Cyan,#4DAFDA,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16102,PLA Lite,Dark Gray,#8C8B8C,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16101,PLA Lite,Gray,#999D9D,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16501,PLA Lite,Green,#00BB31,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16700,PLA Lite,Matte Beige,#ECC3B2,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16301,PLA Lite,Orange,#FF671F,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16200,PLA Lite,Red,#C6001A,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16401,PLA Lite,Sunflower Yellow,#FFB549,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16103,PLA Lite,White,#FFFFFF,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,16400,PLA Lite,Yellow,#EFE255,solid,False,PLA,1000,250,1.75,1.4,210,190,240,55,18.99,bambu
+Bambu Lab,13201,PLA Marble,Red Granite,#AD4E38,solid,False,PLA,1000,250,1.75,1.22,220,190,240,55,21.99,bambu
+Bambu Lab,13103,PLA Marble,White Marble,#F7F3F0,solid,False,PLA,1000,250,1.75,1.22,220,190,240,55,21.99,bambu
+Bambu Lab,11502,PLA Matte,Apple Green,#C2E189,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11102,PLA Matte,Ash Gray,#9B9EA0,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11103,PLA Matte,Bone White,#CBC6B8,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11803,PLA Matte,Caramel,#AE835B,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11101,PLA Matte,Charcoal,#000000,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11602,PLA Matte,Dark Blue,#042F56,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11801,PLA Matte,Dark Brown,#7D6556,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11802,PLA Matte,Dark Chocolate,#4D3324,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11501,PLA Matte,Dark Green,#68724D,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11202,PLA Matte,Dark Red,#BB3D43,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11401,PLA Matte,Desert Tan,#E8DBB7,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11500,PLA Matte,Grass Green,#61C680,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11601,PLA Matte,Ice Blue,#A3D8E1,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11100,PLA Matte,Ivory White,#FFFFFF,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11800,PLA Matte,Latte Brown,#D3B7A7,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11400,PLA Matte,Lemon Yellow,#F7D959,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11700,PLA Matte,Lilac Purple,#AE96D4,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11300,PLA Matte,Mandarin Orange,#F99963,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11600,PLA Matte,Marine Blue,#0078BF,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11104,PLA Matte,Nardo Gray,#757575,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11204,PLA Matte,Plum,#950051,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11201,PLA Matte,Sakura Pink,#E8AFCF,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11200,PLA Matte,Scarlet Red,#DE4343,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11603,PLA Matte,Sky Blue,#56B7E6,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,11203,PLA Matte,Terracotta,#B15533,solid,False,PLA Matte,1000,250,1.75,1.32,220,190,240,55,15.99,bambu
+Bambu Lab,13600,PLA Metal,Cobalt Blue Metallic,#39699E,solid,False,PLA,1000,250,1.75,1.25,220,190,240,55,21.99,bambu
+Bambu Lab,13800,PLA Metal,Copper Brown Metallic,#AA6443,solid,False,PLA,1000,250,1.75,1.25,220,190,240,55,21.99,bambu
+Bambu Lab,13400,PLA Metal,Iridium Gold Metallic,#B39B84,solid,False,PLA,1000,250,1.75,1.25,220,190,240,55,21.99,bambu
+Bambu Lab,13100,PLA Metal,Iron Gray Metallic,#43403D,solid,False,PLA,1000,250,1.75,1.25,220,190,240,55,21.99,bambu
+Bambu Lab,13500,PLA Metal,Oxide Green Metallic,#1D7C6A,solid,False,PLA,1000,250,1.75,1.25,220,190,240,55,21.99,bambu
+Bambu Lab,18600,PLA Palette,Cyan,#0090DA,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,19.99,bambu
+Bambu Lab,18101,PLA Palette,Key,#000000,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,19.99,bambu
+Bambu Lab,18200,PLA Palette,Magenta,#E24585,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,19.99,bambu
+Bambu Lab,18100,PLA Palette,White,#FFFFFF,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,19.99,bambu
+Bambu Lab,18400,PLA Palette,Yellow,#FCE300,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,19.99,bambu
+Bambu Lab,17101,PLA Pure,Absolute Black,#000000,solid,False,PLA,1000,250,1.75,1.24,220,190,220,55,16.99,bambu
+Bambu Lab,17300,PLA Pure,Apricot,#FFB673,solid,False,PLA,1000,250,1.75,1.24,220,190,220,55,16.99,bambu
+Bambu Lab,17600,PLA Pure,Baby Blue,#A4DBE8,solid,False,PLA,1000,250,1.75,1.24,220,190,220,55,16.99,bambu
+Bambu Lab,17200,PLA Pure,Milky Pink,#F7CED7,solid,False,PLA,1000,250,1.75,1.24,220,190,220,55,16.99,bambu
+Bambu Lab,17100,PLA Pure,Pure White,#FFFFFF,solid,False,PLA,1000,250,1.75,1.24,220,190,220,55,16.99,bambu
+Bambu Lab,13909,PLA Silk,Aurora Purple,#7F3696 #006EC9,gradient,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13601,PLA Silk,Blue,#147BD1,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13904,PLA Silk,Blue Hawaii,#418FDE #70C884,multicolor,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13300,PLA Silk,Copper,#5E4B3C,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13912,PLA Silk,Dawn Radiance,#EC984C #6CD4BC #A66EB9 #D87694,gradient,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13901,PLA Silk,Gilded Rose,#FF9425 #C16784,multicolor,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13401,PLA Silk,Gold,#E5B03D,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13502,PLA Silk,Green,#4CE4A0,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13902,PLA Silk,Midnight Blaze,#0047BB #7D1B49,multicolor,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13913,PLA Silk,Mystic Magenta,#720062 #3A913F,multicolor,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13903,PLA Silk,Neon City,#0047BB #BB22A3,multicolor,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13916,PLA Silk,Phantom Blue,#00629B #000000,multicolor,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13202,PLA Silk,Pink,#EEB1C1,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13701,PLA Silk,Purple,#854CE4,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13104,PLA Silk,Silver,#EAECEB,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13906,PLA Silk,South Beach,#F772A4 #00918B,gradient,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13905,PLA Silk,Velvet Eclipse (Black-Red),#000000 #A34342,multicolor,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13105,PLA Silk,White,#FFFFFF,solid,False,PLA Silk,1000,250,1.75,1.32,230,190,240,55,21.99,bambu
+Bambu Lab,13603,PLA Silk+,Baby Blue,#A8C6EE,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13604,PLA Silk+,Blue,#008BDA,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13506,PLA Silk+,Candy Green,#018814,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13205,PLA Silk+,Candy Red,#D02727,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13404,PLA Silk+,Champagne,#F3CFB2,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13405,PLA Silk+,Gold,#F4A925,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13507,PLA Silk+,Mint,#96DCB9,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13207,PLA Silk+,Pink,#F7ADA6,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13702,PLA Silk+,Purple,#8671CB,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13206,PLA Silk+,Rose Gold,#BA9594,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13109,PLA Silk+,Silver,#C8C8C8,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13108,PLA Silk+,Titan Gray,#5F6367,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13110,PLA Silk+,White,#FFFFFF,solid,False,PLA Silk,1000,250,1.75,1.27,230,190,240,55,15.99,bambu
+Bambu Lab,13501,PLA Sparkle,Alpine Green Sparkle,#3F5443,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,13402,PLA Sparkle,Classic Gold Sparkle,#CEA629,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,13200,PLA Sparkle,Crimson Red Sparkle,#792B36,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,13101,PLA Sparkle,Onyx Black Sparkle,#2D2B28,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,13700,PLA Sparkle,Royal Purple Sparkle,#483D8B,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,13102,PLA Sparkle,Slate Gray Sparkle,#8E9089,solid,False,PLA,1000,250,1.75,1.26,220,190,240,55,21.99,bambu
+Bambu Lab,12101,PLA Tough,Black,#25282A,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12102,PLA Tough,Gray,#515A6C,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12700,PLA Tough,Lavender Blue,#6667AB,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12600,PLA Tough,Light Blue,#0085AD,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12300,PLA Tough,Orange,#FF7F41,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12500,PLA Tough,Pine Green,#00482B,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12103,PLA Tough,Silver,#898D8D,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12200,PLA Tough,Vermilion Red,#DD3C22,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12100,PLA Tough,White,#F9F7F4,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12400,PLA Tough,Yellow,#FEDB00,solid,False,PLA,1000,,1.75,1.26,220,190,240,55,28.99,bambu
+Bambu Lab,12104,PLA Tough+,Black,#000000,solid,False,PLA,1000,250,1.75,1.21,245,220,250,55,20.99,bambu
+Bambu Lab,12601,PLA Tough+,Cyan,#009BD8,solid,False,PLA,1000,250,1.75,1.21,245,220,250,55,20.99,bambu
+Bambu Lab,12105,PLA Tough+,Gray,#AFB1AE,solid,False,PLA,1000,250,1.75,1.21,245,220,250,55,20.99,bambu
+Bambu Lab,12301,PLA Tough+,Orange,#DC3A27,solid,False,PLA,1000,250,1.75,1.21,245,220,250,55,20.99,bambu
+Bambu Lab,12106,PLA Tough+,Silver,#959698,solid,False,PLA,1000,250,1.75,1.21,245,220,250,55,20.99,bambu
+Bambu Lab,12107,PLA Tough+,White,#FFFFFF,solid,False,PLA,1000,250,1.75,1.21,245,220,250,55,20.99,bambu
+Bambu Lab,12401,PLA Tough+,Yellow,#F4D53F,solid,False,PLA,1000,250,1.75,1.21,245,220,250,55,20.99,bambu
+Bambu Lab,13611,PLA Translucent,Blue,#0047BB,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13211,PLA Translucent,Cherry Pink,#F5B6CD,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13610,PLA Translucent,Ice Blue,#B8CDE9,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13711,PLA Translucent,Lavender,#B8ACD6,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13510,PLA Translucent,Light Jade,#96D8AF,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13410,PLA Translucent,Mellow Yellow,#F5DBAB,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13301,PLA Translucent,Orange,#F74E02,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13710,PLA Translucent,Purple,#8344B0,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13210,PLA Translucent,Red,#B50011,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13612,PLA Translucent,Teal,#009FA1,solid,True,PLA,1000,250,1.75,1.22,220,190,240,55,15.99,bambu
+Bambu Lab,13107,PLA Wood,Black Walnut,#4F3F24,solid,False,PLA Wood,1000,250,1.75,1.21,220,190,240,55,21.99,bambu
+Bambu Lab,13505,PLA Wood,Classic Birch,#918669,solid,False,PLA Wood,1000,250,1.75,1.21,220,190,240,55,21.99,bambu
+Bambu Lab,13801,PLA Wood,Clay Brown,#995F11,solid,False,PLA Wood,1000,250,1.75,1.21,220,190,240,55,21.99,bambu
+Bambu Lab,13403,PLA Wood,Ochre Yellow,#C98935,solid,False,PLA Wood,1000,250,1.75,1.21,220,190,240,55,21.99,bambu
+Bambu Lab,13204,PLA Wood,Rosewood,#4C241C,solid,False,PLA Wood,1000,250,1.75,1.21,220,190,240,55,21.99,bambu
+Bambu Lab,13106,PLA Wood,White Oak,#D6CCA3,solid,False,PLA Wood,1000,250,1.75,1.21,220,190,240,55,21.99,bambu
+Bambu Lab,14100,PLA-CF,Black,#000000,solid,False,PLA-CF,1000,250,1.75,1.22,220,210,250,55,31.99,bambu
+Bambu Lab,14200,PLA-CF,Burgundy Red,#951E23,solid,False,PLA-CF,1000,250,1.75,1.22,220,210,250,55,31.99,bambu
+Bambu Lab,14700,PLA-CF,Iris Purple,#69398E,solid,False,PLA-CF,1000,250,1.75,1.22,220,210,250,55,31.99,bambu
+Bambu Lab,14600,PLA-CF,Jeans Blue,#6E88BC,solid,False,PLA-CF,1000,250,1.75,1.22,220,210,250,55,31.99,bambu
+Bambu Lab,14101,PLA-CF,Lava Gray,#4D5054,solid,False,PLA-CF,1000,250,1.75,1.22,220,210,250,55,31.99,bambu
+Bambu Lab,14500,PLA-CF,Matcha Green,#5C9748,solid,False,PLA-CF,1000,250,1.75,1.22,220,210,250,55,31.99,bambu
+Bambu Lab,14601,PLA-CF,Royal Blue,#2842AD,solid,False,PLA-CF,1000,250,1.75,1.22,220,210,250,55,31.99,bambu
+Bambu Lab,73100,PPA-CF,Black,#000000,solid,False,PA,,,1.75,1.17,290,280,320,100,195.99,bambu
+Bambu Lab,76100,PPS-CF,Black,#000000,solid,False,Other,1000,250,1.75,1.26,320,310,340,110,169.32,bambu
+Bambu Lab,66400,PVA,Clear,#F0F1A8,solid,True,Support,500,250,1.75,1.27,220,210,250,55,73.98,bambu
+Bambu Lab,66100,Support for ABS,White,#FFFFFF,solid,False,Support,500,250,1.75,1.16,270,240,270,90,23.98,bambu
+Bambu Lab,65500,Support for PA/PET,Green,#C0DF16,solid,False,Support,500,250,1.75,1.22,280,260,300,100,34.99,bambu
+Bambu Lab,65104,Support for PLA,White,#FFFFFF,solid,False,Support,500,250,1.75,1.3,220,190,240,55,39.98,bambu
+Bambu Lab,65103,Support for PLA/PETG,Black,#000000,solid,False,Support,500,250,1.75,1.19,210,190,240,60,63.98,bambu
+Bambu Lab,65102,Support for PLA/PETG,Nature,#FFFFFF,solid,True,Support,500,250,1.75,1.19,210,190,240,60,63.98,bambu
+Bambu Lab,56100,TPU 75A (2.85mm),Black,#000000,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56600,TPU 75A (2.85mm),Cyan,#00A3E1,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56500,TPU 75A (2.85mm),Dark Green,#617354,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56401,TPU 75A (2.85mm),Dark Ivory,#F1E6B2,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56501,TPU 75A (2.85mm),Grass Green,#7CCC6C,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56400,TPU 75A (2.85mm),Lemon Yellow,#FBDB65,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56300,TPU 75A (2.85mm),Mandarin Orange,#FFA06A,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56701,TPU 75A (2.85mm),Pink,#FABBCB,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56700,TPU 75A (2.85mm),Purple,#AD96DC,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,56200,TPU 75A (2.85mm),Red,#E4002B,solid,False,TPU,1000,250,2.85,1.17,230,,,30,,bambu
+Bambu Lab,51107,TPU 85A,Black,#000000,solid,False,TPU,1000,250,1.75,1.18,225,200,240,35,41.99,bambu
+Bambu Lab,51500,TPU 85A,Light Cyan,#C3E2D6,solid,False,TPU,1000,250,1.75,1.18,225,200,240,35,41.99,bambu
+Bambu Lab,51501,TPU 85A,Lime Green,#CDEA80,solid,False,TPU,1000,250,1.75,1.18,225,200,240,35,41.99,bambu
+Bambu Lab,51305,TPU 85A,Neon Orange,#F68B1B,solid,False,TPU,1000,250,1.75,1.18,225,200,240,35,41.99,bambu
+Bambu Lab,51201,TPU 85A,Rose Beige/Flesh,#F3CFB2,solid,False,TPU,1000,250,1.75,1.18,225,200,240,35,41.99,bambu
+Bambu Lab,51103,TPU 90A,Black,#000000,solid,False,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,51901,TPU 90A,Blaze,#D21B3C #F1AAA8,gradient,False,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,51800,TPU 90A,Cocoa Brown,#5C4738,solid,False,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,51601,TPU 90A,Crystal Blue,#7EB4E1,solid,True,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,51900,TPU 90A,Frozen,#40B6E4 #FFFFFF,gradient,False,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,51700,TPU 90A,Grape Jelly,#D6ABFF,solid,True,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,51106,TPU 90A,Quicksilver,#9EA2A2,solid,False,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,51105,TPU 90A,White,#FFFFFF,solid,False,TPU,1000,250,1.75,1.24,225,200,240,35,38.99,bambu
+Bambu Lab,50101,TPU 95A,Black,#000000,solid,False,TPU,,,1.75,1.22,230,200,250,35,41.99,bambu
+Bambu Lab,50100,TPU 95A,White,#FFFFFF,solid,False,TPU,,,1.75,1.22,230,200,250,35,41.99,bambu
+Bambu Lab,51100,TPU 95A HF,Black,#101820,solid,False,TPU,1000,250,1.75,1.22,230,200,250,35,38.99,bambu
+Bambu Lab,51600,TPU 95A HF,Blue,#0072CE,solid,False,TPU,1000,250,1.75,1.22,230,200,250,35,38.99,bambu
+Bambu Lab,51101,TPU 95A HF,Gray,#898D8D,solid,False,TPU,1000,250,1.75,1.22,230,200,250,35,38.99,bambu
+Bambu Lab,51200,TPU 95A HF,Red,#C8102E,solid,False,TPU,1000,250,1.75,1.22,230,200,250,35,38.99,bambu
+Bambu Lab,51102,TPU 95A HF,White,#FFFFFF,solid,False,TPU,1000,250,1.75,1.22,230,200,250,35,38.99,bambu
+Bambu Lab,51400,TPU 95A HF,Yellow,#F3E600,solid,False,TPU,1000,250,1.75,1.22,230,200,250,35,38.99,bambu
+Bambu Lab,53101,TPU for AMS,Black,#000000,solid,False,TPU,1000,250,1.75,1.26,230,220,240,35,34.99,bambu
+Bambu Lab,53600,TPU for AMS,Blue,#5898DD,solid,False,TPU,1000,250,1.75,1.26,230,220,240,35,34.99,bambu
+Bambu Lab,53102,TPU for AMS,Gray,#939393,solid,False,TPU,1000,250,1.75,1.26,230,220,240,35,34.99,bambu
+Bambu Lab,53500,TPU for AMS,Neon Green,#90FF1A,solid,False,TPU,1000,250,1.75,1.26,230,220,240,35,34.99,bambu
+Bambu Lab,53200,TPU for AMS,Red,#ED0000,solid,False,TPU,1000,250,1.75,1.26,230,220,240,35,34.99,bambu
+Bambu Lab,53100,TPU for AMS,White,#FFFFFF,solid,False,TPU,1000,250,1.75,1.26,230,220,240,35,34.99,bambu
+Bambu Lab,53400,TPU for AMS,Yellow,#F9EF41,solid,False,TPU,1000,250,1.75,1.26,230,220,240,35,34.99,bambu
